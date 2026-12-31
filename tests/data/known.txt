@@ -1,0 +1,500 @@
+systemd	"/media/p ;*|x" 1547 "O\5cxe8\5cx16f\5cxc4\5cxc3"	/media/p ;*|x	1547	O\e8\16f\c4\c3
+systemd	"/media/p ;*|x" 309	/media/p ;*|x	309
+systemd	"/media/p ;[x" 1513	/media/p ;[x	1513
+systemd	"/media/p ;[x" 2640 "'\5c\5c\5c\5c" "~\5c\5cx41b" "b_/b@+\5c\5cnz" "+\5cx13#"	/media/p ;[x	2640	'\5c\5c	~\5cx41b	b_/b@+\5cnz	+\13#
+systemd	"/media/p x" 1410 ")\5cx1b_a9)~<"	/media/p x	1410	)\1b_a9)~<
+systemd	"/media/p x" 1691 "[>\5c\5c\5c\5c(><" "\5c"\5cx0f\5c\5c\5c\5c"	/media/p x	1691	[>\5c\5c(><	"\0f\5c\5c
+systemd	"/media/p x" 2546 "'yb\5cx17[\5c"\5c\5cx41" "yb$$\5c\5c" "]-\5c\5c\5c\5c/a\5cx15" 9z#$${HOME}{	/media/p x	2546	'yb\17["\5cx41	yb$\5c	]-\5c\5c/a\15	9z#${HOME}{
+systemd	"/media/p x" 734 %%~> "'~c!" "字'y,\5cx19"	/media/p x	734	%~>	'~c!	字'y,\19
+systemd	"/media/p# x" 1135 _a=c__$$~	/media/p# x	1135	_a=c__$~
+systemd	"/media/p# x" 1339 "" bx_字 "\5cx14y,-$$<" ^$$HOME{)	/media/p# x	1339		bx_字	\14y,-$<	^$HOME{)
+systemd	"/media/p# x" 1657 "" "'|$$09/90" ~,(%%%% $$0/.%%%%&) ""	/media/p# x	1657		'|$09/90	~,(%%	$0/.%%&)	
+systemd	"/media/p# x" 2396 %%h ".cy\5cx16" "\5c\5cn/a/b" (:字=	/media/p# x	2396	%h	.cy\16	\5cn/a/b	(:字=
+systemd	/media/args 1035 " ;[>-cx?" "" /+>;	/media/args	1035	 ;[>-cx?		/+>;
+systemd	/media/p%%.yx0x 234 , "z\5cx11" ")\5c\5c(?9%%d" "/\5c\5c%%c."	/media/p%.yx0x	234	,	z\11	)\5c(?9%d	/\5c%c.
+systemd	/media/p%%h}x 550 "{{@)@ " ""	/media/p%h}x	550	{{@)@ 	
+systemd	/media/p%%z%%%%^x 1193	/media/p%z%%^x	1193
+systemd	/media/p& --x=x 132 yb -& "'\5c\5c''$$HOME\5c\5c\5c\5c\5c\5c" "͋\5cx04\5cxe07\5cx96"	/media/p& --x=x	132	yb	-&	'\5c''$HOME\5c\5c\5c	\cd\8b\04\e07\96
+systemd	/media/p& --x=x 2581 :[ "\5c\5cx41,'[c--x=" @/a/b "\5c\5c\5c\5ca9- ;%% #\5c\5c" " 0.._b-?:"	/media/p& --x=x	2581	:[	\5cx41,'[c--x=	@/a/b	\5c\5ca9- ;% #\5c	 0.._b-?:
+systemd	/media/p))x 1127 "/a/b$$HOMEz ;x`" ""	/media/p))x	1127	/a/b$HOMEz ;x`	
+systemd	/media/p):9xyax 344 a/y$$:.<|	/media/p):9xyax	344	a/y$:.<|
+systemd	/media/p+x 2112 " 9\5cx0d*--x=[" --x=.yb.y "]\5cxfc<\5cx05K\5cx96"	/media/p+x	2112	 9\0d*--x=[	--x=.yb.y	]\fc<\05K\96
+systemd	/media/p,%%dx 2090 "\5c\5cx41/a/bx9b ; ;)"	/media/p,%dx	2090	\5cx41/a/bx9b ; ;)
+systemd	/media/p-abbx 310 "]\5cx13[" "\5cx14\5c\5c"	/media/p-abbx	310	]\13[	\14\5c
+systemd	/media/p-x 2857 "" 0/-,(	/media/p-x	2857		0/-,(
+systemd	/media/p-x 776 "\5cx14-\5c\5cn_\5cx06xz0'" ]-/$$HOME#._x "\5c\5c\5c\5c ~;/b\5cx04>" "" "ʤ\5cxce\5cxd4Ǔ"	/media/p-x	776	\14-\5cn_\06xz0'	]-/$HOME#._x	\5c\5c ~;/b\04>		\ca\a4\ce\d4\c7\93
+systemd	/media/p._-x 2576 "-[%%d9_y--x=+\5c"" "<x'x__)" "'\5c\5c''b'!`_c" *	/media/p._-x	2576	-[%d9_y--x=+"	<x'x__)	'\5c''b'!`_c	*
+systemd	/media/p0y`x 958 "\5c\5c^"	/media/p0y`x	958	\5c^
+systemd	/media/p9!9字>x 2181 ñ "\5cx17'\5c\5c''?"	/media/p9!9字>x	2181	ñ	\17'\5c''?
+systemd	/media/p9by0x 716 ",|@--x=0';" .- 9b]!.+ ">;\5c\5c%%\5c\5c\5c\5c^[\5cx11" "r\5cx07\5cxa0\5c"\5cxce\5cxe2"	/media/p9by0x	716	,|@--x=0';	.-	9b]!.+	>;\5c%\5c\5c^[\11	r\07\a0"\ce\e2
+systemd	/media/p:--x=%%h-_字%%x 2936 ` "" "\5cx12b/xx)/a/b%%d" ( "\5c",x("	/media/p:--x=%h-_字%x	2936	`		\12b/xx)/a/b%d	(	",x(
+systemd	/media/p:;x 1019 + = c_x> ">`\5cx19y?0'"	/media/p:;x	1019	+	=	c_x>	>`\19y?0'
+systemd	/media/p:;x 2151 "" "(\5cx16;%%%%%%0" ""	/media/p:;x	2151		(\16;%%%0	
+systemd	/media/p:;x 994 "?yx* ;%%[" :x_0 "%%d$$=#['\5c\5c''90" )}--x=	/media/p:;x	994	?yx* ;%[	:x_0	%d$=#['\5c''90	)}--x=
+systemd	/media/p<x 2222 )b0  "\5c\5c./-_ax" ,|c%%h%%# "" >	/media/p<x	2222	)b0 	\5c./-_ax	,|c%h%#		>
+systemd	/media/p<x 2957 "%%\5c\5cx41ñ@_-9($$HOME" /a/b;ca/ ">\5cx91\5cxa1\5cxb04\5cxb4"	/media/p<x	2957	%\5cx41ñ@_-9($HOME	/a/b;ca/	>\91\a1\b04\b4
+systemd	/media/p<y::x 1299 "\5c\5c+&" "\5cx12\5cxb36\5cxb0\5cx8fa"	/media/p<y::x	1299	\5c+&	\12\b36\b0\8fa
+systemd	/media/p<y::x 2327 "" "{/ ; ," b[a%%%%cy	/media/p<y::x	2327		{/ ; ,	b[a%%cy
+systemd	/media/p<y::x 2505 %%hb_~%%d$$$$} @ "]>\5c\5c%%"	/media/p<y::x	2505	%hb_~%d$$}	@	]>\5c%
+systemd	/media/p>&}]a9<x 1757 "" x/9y-z*_0.z "'\5c\5c''>\5cx04%%+$$$$<" (.b%% "\5c\5cn{"	/media/p>&}]a9<x	1757		x/9y-z*_0.z	'\5c''>\04%+$$<	(.b%	\5cn{
+systemd	/media/p>bz&x 2766 "-/__-0 " <| "!(\5cxf4k\5cxbe#"	/media/p>bz&x	2766	-/__-0 	<|	!(\f4k\be#
+systemd	/media/p@9--x=x 289 "!\5c"\5cx0e[--x= \5c"" "$$~\5cx16;:?{"	/media/p@9--x=x	289	!"\0e[--x= "	$~\16;:?{
+systemd	/media/p]<x 1966 "" "a.-%%%%'^" ".9'\5c\5c''z\5c\5c" ">=  "	/media/p]<x	1966		a.-%%'^	.9'\5c''z\5c	>=  
+systemd	/media/p^(x 2647	/media/p^(x	2647
+systemd	/media/p^-x9!x 2540 "\5c\5c\5c\5c[\5c\5c\5c\5c" "=9 ,"	/media/p^-x9!x	2540	\5c\5c[\5c\5c	=9 ,
+systemd	/media/p^}(~%% ~x 2645	/media/p^}(~% ~x	2645
+systemd	/media/p_,x 2561 "" "'\5c\5c''^\5cx19/a/b%%z\5cn" ", ;?/_a--x=a.cya"	/media/p_,x	2561		'\5c''^\19/a/b%z\0a	, ;?/_a--x=a.cya
+systemd	/media/p_.%%h,z@x 2126 /zx%%h#{_x// "\5cxfaF\5cxc2`\5cx8d\5c\5c"	/media/p_.%h,z@x	2126	/zx%h#{_x//	\faF\c2`\8d\5c
+systemd	/media/p_9b+cx0x 2186 "^/b-c/\5c\5c~^\5cx07"	/media/p_9b+cx0x	2186	^/b-c/\5c~^\07
+systemd	/media/p__ .zx 692 "\5cx1f\5c\5c%%h* ;\5c\5cn'\5c\5c''" "z\5c\5c%%0'\5cx05" .)$$$$@} "$$HOME\5c"/a/b^" "<\5c\5c&-a\5c"<+"	/media/p__ .zx	692	\1f\5c%h* ;\5cn'\5c''	z\5c%0'\05	.)$$@}	$HOME"/a/b^	<\5c&-a"<+
+systemd	/media/pa_ x 1307 " 9y$$HOME 99(`"	/media/pa_ x	1307	 9y$HOME 99(`
+systemd	/media/pa_ x 1933 "!字'\5c\5c''0/[a/_@"	/media/pa_ x	1933	!字'\5c''0/[a/_@
+systemd	/media/pay0!%%dx 2283	/media/pay0!%dx	2283
+systemd	/media/pbb_>@x 1264 "\5c\5czy($$HOME\5cx10}"	/media/pbb_>@x	1264	\5czy($HOME\10}
+systemd	/media/pbb_>@x 369 ñ|b$$$$ "\5cx12\5cx15?\5ct"	/media/pbb_>@x	369	ñ|b$$	\12\15?\09
+systemd	/media/pbba.x 2403 "@!\5c\5c\5c\5c_90'\5c\5c''" &)+y "b\5c\5c%% _y%%h%%d&" "|0\5c\5cn\5cx1e"	/media/pbba.x	2403	@!\5c\5c_90'\5c''	&)+y	b\5c% _y%h%d&	|0\5cn\1e
+systemd	/media/pb{x 158 "" "" "^|\5c"" "\5ct-cac[=<" "}!\5c"_\5c"\5c\5c\5c\5c" "\5cx8cUA\5cxaf\5cxb05"	/media/pb{x	158			^|"	\09-cac[=<	}!"_"\5c\5c	\8cUA\af\b05
+systemd	/media/pb{x 2122 %%	/media/pb{x	2122	%
+systemd	/media/pb{x 976 "" x.b]`yxa	/media/pb{x	976		x.b]`yxa
+systemd	/media/pc.cy x 66 `z^ "\5c\5cn字$$HOME"	/media/pc.cy x	66	`z^	\5cn字$HOME
+systemd	/media/pc0z@c9_yy@<x 2187 " ;?\5c\5c\5c\5c" [/a/b{$$-_ "" "'\5c\5c''?|"	/media/pc0z@c9_yy@<x	2187	 ;?\5c\5c	[/a/b{$-_		'\5c''?|
+systemd	/media/pc0z@c9_yy@<x 2254 yx	/media/pc0z@c9_yy@<x	2254	yx
+systemd	/media/pc0z@c9_yy@<x 2300 } +bxzx-y ? --x=	/media/pc0z@c9_yy@<x	2300	}	+bxzx-y ?	--x=
+systemd	/media/pca x99.x 1546 -b$${HOME}-` "'\5c\5c''%%" "" "^'<" 0ñ|zc9x9	/media/pca x99.x	1546	-b${HOME}-`	'\5c''%		^'<	0ñ|zc9x9
+systemd	/media/pca x99.x 1552	/media/pca x99.x	1552
+systemd	/media/pcba>x 2059 "" "\5c\5c>\5c"$$$$_=" "\5c\5c\5c\5c"	/media/pcba>x	2059		\5c>"$$_=	\5c\5c
+systemd	/media/pcba>x 2611 "" 0 "+\5c\5c\5c\5ccb(%%d\5c\5c" "y09 ;" ]	/media/pcba>x	2611		0	+\5c\5ccb(%d\5c	y09 ;	]
+systemd	/media/pcx 253 "?%%>&00\5cx0e" | "\5c\5c{"	/media/pcx	253	?%>&00\0e	|	\5c{
+systemd	/media/px.字zz%%0.x0x 220 "'\5c\5c''.cc)\5c".x_{" -#.zy$${HOME} ""  z_#cy0z 0by$${HOME}z~	/media/px.字zz%0.x0x	220	'\5c''.cc)".x_{	-#.zy${HOME}		 z_#cy0z	0by${HOME}z~
+systemd	/media/px=x 1947	/media/px=x	1947
+systemd	/media/px=x 2041 ].$${HOME}}- * ""	/media/px=x	2041	].${HOME}}-	*	
+systemd	/media/pxx9z+!--x=%%hzxzx 1952 $$$$:+ b "" ""	/media/pxx9z+!--x=%hzxzx	1952	$$:+	b		
+systemd	/media/pyab+ &>(`x 1529 "{x\5c\5c\5cx15" " ~" /a/b< `--x=!(	/media/pyab+ &>(`x	1529	{x\5c\15	 ~	/a/b<	`--x=!(
+systemd	/media/pyx 1469 "a_\5cx11| ñ"	/media/pyx	1469	a_\11| ñ
+systemd	/media/pyx 1762 "=\5cx19\5c\5cn" "*:>$$\5c\5c%%h " "%%/ac@[ ;{\5c\5cn" "9%%z\5cx08 "	/media/pyx	1762	=\19\5cn	*:>$\5c%h 	%/ac@[ ;{\5cn	9%z\08 
+systemd	/media/pz[x 2136 ".#\5cx02$$\5cx0c" "" "{\5ct\5c\5c"	/media/pz[x	2136	.#\02$\0c		{\09\5c
+systemd	/media/pz[x 2882  -) "c_*\5c"`"	/media/pz[x	2882	 -)	c_*"`
+systemd	/media/pz_~y--x 1194  9 "'%%\5c\5c%%="	/media/pz_~y--x	1194	 9	'%\5c%=
+systemd	/media/pza_x 2004 "\5cx1f" "" "\5cx08acy)\5c\5cx41?\5c\5c%%" /a/b	/media/pza_x	2004	\1f		\08acy)\5cx41?\5c%	/a/b
+systemd	/media/pza_x 2811 %%h	/media/pza_x	2811	%h
+systemd	/media/pzx 2545	/media/pzx	2545
+systemd	/media/pzx 2592 "\5cx18}" "\5cxeb\5cxcc\5cxfa\5cxe4N)"	/media/pzx	2592	\18}	\eb\cc\fa\e4N)
+systemd	/media/pz~x 1186 : /-c "字| %%d@(" ]-.c  "\5c\5cn ]\5cx1f"	/media/pz~x	1186	:	/-c	字| %d@(	]-.c 	\5cn ]\1f
+systemd	/media/pz~x 1931 z9 ":~'\5c\5c''0ax字z_字" /z~-c. ~,~]	/media/pz~x	1931	z9	:~'\5c''0ax字z_字	/z~-c.	~,~]
+systemd	/media/pz~x 2623 "$${HOME}\5c\5c\5c\5c" -a9%%d9y.--x=bx	/media/pz~x	2623	${HOME}\5c\5c	-a9%d9y.--x=bx
+systemd	/media/pz~x 691	/media/pz~x	691
+systemd	/media/p{(bx 1719 "%%d~\5cx14_x99ycc'\5c\5c''" "!\5cx0b\5c\5c\5c"" "9aay(\5cx06!xb/" "} c< >\5c\5cn"	/media/p{(bx	1719	%d~\14_x99ycc'\5c''	!\0b\5c"	9aay(\06!xb/	} c< >\5cn
+systemd	/media/p{(bx 2046 b-*9_%%dzb{	/media/p{(bx	2046	b-*9_%dzb{
+systemd	/media/p{x 1253 "~~c_%%d\5c\5cn=$$HOME" "" `$${HOME}$$HOME	/media/p{x	1253	~~c_%d\5cn=$HOME		`${HOME}$HOME
+systemd	/media/p|c0aabx 1400 *-b} __(=.*_9a@ "" "\5c\5c\5c\5c)"	/media/p|c0aabx	1400	*-b}	__(=.*_9a@		\5c\5c)
+systemd	/media/p|c0aabx 882 "\5c\5cx41-"	/media/p|c0aabx	882	\5cx41-
+systemd	/media/p};x 61 %%d_|) "~,yb9^\5cx0dz9?"	/media/p};x	61	%d_|)	~,yb9^\0dz9?
+systemd	/media/p}x 1306 "\5c\5cn\5c"'"	/media/p}x	1306	\5cn"'
+systemd	/media/p9@x 1850 "" "y9y{\5cx1d=a.-"	/media/p9@x	1850		y9y{\1d=a.-
+systemd	/media/p9@x 1854 "$$ñ(<\5cx04%%%%" "" c_-	/media/p9@x	1854	$ñ(<\04%%		c_-
+systemd	/media/p9@x 2326  	/media/p9@x	2326	 
+systemd	/media/p ñ[cy&,9x 110 "\5c\5c{/ca$$HOME"	/media/p ñ[cy&,9x	110	\5c{/ca$HOME
+systemd	/media/p ñ[cy&,9x 807 "\5c\5cn/a/bxa." $$	/media/p ñ[cy&,9x	807	\5cn/a/bxa.	$
+systemd	/media/pñx 653 ">, >\5c"" <@|*_cx # "\5cxa3N\5cx9f\5cxf5k\5cx07"	/media/pñx	653	>, >"	<@|*_cx	#	\a3N\9f\f5k\07
+systemd	/media/p字;x 2127	/media/p字;x	2127
+systemd	/media/p字;x 2472 "" "+>}%%%%\5cx05;$${HOME}"  ) ñ	/media/p字;x	2472		+>}%%\05;${HOME}	 )	ñ
+systemd	@"/media/p9a0* $x" "/media/p9a0* $$x" 136 "" "\5cx06\5c\5c\5c\5c\5cx18=ñ>&"  /a/b--_# ",x\5c\5cx41<*xx-0."	/media/p9a0* $x	136		\06\5c\5c\18=ñ>&	 /a/b--_#	,x\5cx41<*xx-0.
+systemd	@"/media/p9a0* $x" "/media/p9a0* $$x" 1741	/media/p9a0* $x	1741
+systemd	@"/media/p9a0* $x" "/media/p9a0* $$x" 2870 " ;#'\5c\5c''cc/c9x" ]%%%%	/media/p9a0* $x	2870	 ;#'\5c''cc/c9x	]%%
+systemd	@"/media/p=字zyc ;$x" "/media/p=字zyc ;$$x" 2032 " ,:" "\5c\5c" |- ` "0~\5cx01"	/media/p=字zyc ;$x	2032	 ,:	\5c	|-	`	0~\01
+systemd	@/media/p$$x /media/p$$$$x 243 "?\5cxef*\5cxf2\5cxf6\5cxe7"	/media/p$$x	243	?\ef*\f2\f6\e7
+systemd	@/media/p$$x /media/p$$$$x 874 "~@\5cx11\5cx05_;" b! "" #$${HOME}| ".ñ\5ct$$$$"	/media/p$$x	874	~@\11\05_;	b!		#${HOME}|	.ñ\09$$
+systemd	@/media/p$HOMEx /media/p$$HOMEx 1610 ># ayy*;& 	/media/p$HOMEx	1610	>#	ayy*;& 
+systemd	@/media/p$xcx /media/p$$xcx 2731 $$HOMEb^?<|. x# "" cca:99 "\5cx04"	/media/p$xcx	2731	$HOMEb^?<|.	x#		cca:99	\04
+systemd	@/media/p%%h$HOMEx /media/p%%h$$HOMEx 2860 "" "\5c"." < "/ax'):@~(" ,+]+[	/media/p%h$HOMEx	2860		".	<	/ax'):@~(	,+]+[
+systemd	@/media/p({=[${HOME}x /media/p({=[$${HOME}x 1020 "9-&>'\5c\5c''xa$$HOME--x=" "\5cx10*^$$" -xa(_%%%%字 ""	/media/p({=[${HOME}x	1020	9-&>'\5c''xa$HOME--x=	\10*^$	-xa(_%%字	
+systemd	@/media/p({=[${HOME}x /media/p({=[$${HOME}x 2532 "\5c\5c]#:$$HOME(" %%b./字9	/media/p({=[${HOME}x	2532	\5c]#:$HOME(	%b./字9
+systemd	@/media/p:$HOME$]c9ax /media/p:$$HOME$$]c9ax 1538 "z_a`\5c\5c" ".b9_*\5c"?\5c""	/media/p:$HOME$]c9ax	1538	z_a`\5c	.b9_*"?"
+systemd	@/media/p[=$yb009c)x /media/p[=$$yb009c)x 497 "" ?zz/c9ñay# " "	/media/p[=$yb009c)x	497		?zz/c9ñay#	 
+systemd	@/media/p^ $x /media/p^ $$x 2303 [{%%- "\5c\5cx41\5cx1fayy\5c\5cn:ba" ~	/media/p^ $x	2303	[{%-	\5cx41\1fayy\5cn:ba	~
+systemd	@/media/p^ $x /media/p^ $$x 2694	/media/p^ $x	2694
+systemd	@/media/p_y${HOME},|^x /media/p_y$${HOME},|^x 2910 "" ">x_%%h/zyy\5c\5c" "'"	/media/p_y${HOME},|^x	2910		>x_%h/zyy\5c	'
+systemd	@/media/pba${HOME}=x /media/pba$${HOME}=x 1941	/media/pba${HOME}=x	1941
+systemd	@/media/pba${HOME}=x /media/pba$${HOME}=x 777 { z$$$$^$${HOME}%%dñ$$HOME "'\5c\5c'')-字"	/media/pba${HOME}=x	777	{	z$$^${HOME}%dñ$HOME	'\5c'')-字
+systemd	@/media/pñ $HOME${HOME}<[x /media/pñ $$HOME$${HOME}<[x 568 ""	/media/pñ $HOME${HOME}<[x	568	
+systemd	@/media/p字a<${HOME}x /media/p字a<$${HOME}x 2620	/media/p字a<${HOME}x	2620
+desktop	"/media/p ;*|x" 1873 "/%%h ):" "# " "\5c\5c\5c\5c\5c\5c\5c\5c{..a\5c\5c\5c\5c%%\5c\5c\5c\5c\5c\5c\5c\5c%%%%" "\5c\5c${HOME}"	/media/p ;*|x	1873	/%h ):	# 	\5c\5c{..a\5c%\5c\5c%%	${HOME}
+desktop	"/media/p ;9\5c\5c$\5c\5c${HOME}cbax" 2700 " \5c\5c\5c\5c  --x=" "\5c\5c$HOME" ñ, ",[/z ;b_z"	/media/p ;9$${HOME}cbax	2700	 \5c  --x=	$HOME	ñ,	,[/z ;b_z
+desktop	"/media/p ;[x" 292 "@@\5c\5c\5c\5c(<\5c\5c""	/media/p ;[x	292	@@\5c(<"
+desktop	"/media/p b:(ñzx" 1300 "@ \5c\5c\5c\5c%%["	/media/p b:(ñzx	1300	@ \5c%[
+desktop	"/media/p b:(ñzx" 231 .ay-= %%h "\5c\5c\5c\5cx41="	/media/p b:(ñzx	231	.ay-=	%h	\5cx41=
+desktop	"/media/p x" 1263 "%%h] ;-ab{ " "{!)0_"	/media/p x	1263	%h] ;-ab{ 	{!)0_
+desktop	"/media/p x" 26	/media/p x	26
+desktop	"/media/p# x" 2774 "%%{\5c\5c${HOME}.//a-" "x*" ";/b|c9#" ">\5c\5c$\5c\5c$" "?\5c\5c\5c\5c%%?+"	/media/p# x	2774	%{${HOME}.//a-	x*	;/b|c9#	>$$	?\5c%?+
+desktop	"/media/p# x" 904 " ;,)字 \5c\5c\5c\5c\5c\5c\5c\5c ;" _.x "9/x.ya~9a-"	/media/p# x	904	 ;,)字 \5c\5c ;	_.x	9/x.ya~9a-
+desktop	"/media/p#x" 2017 "/z9x\5c\5c$\5c\5c$\5c\5c$cybx0x" "" "\5c\5c\5c\5c{'\5c\5c\5c\5c''yz#" }/99	/media/p#x	2017	/z9x$$$cybx0x		\5c{'\5c''yz#	}/99
+desktop	"/media/p'\5c\5c\5c\5c''<\5c\5c\5c\5cnx" 134 "\5c\5c\5c\5cnb@%%%%./(" "&}/a/b>?\5c\5c""	/media/p'\5c''<\5cnx	134	\5cnb@%%./(	&}/a/b>?"
+desktop	"/media/p'\5c\5c\5c\5c''<\5c\5c\5c\5cnx" 555 "^\5c\5c\5c\5c%%ñ"	/media/p'\5c''<\5cnx	555	^\5c%ñ
+desktop	"/media/p({\5c\5c\5c\5cn<\5c\5c\5c\5cn x" 2275 "'\5c\5c\5c\5c''" "0_?~ñ" 9_ "" --x=	/media/p({\5cn<\5cn x	2275	'\5c''	0_?~ñ	9_		--x=
+desktop	"/media/p):9xyax" 1143 "?\5c\5c$_x9" }	/media/p):9xyax	1143	?$_x9	}
+desktop	"/media/p):9xyax" 2314 - "" "bax&\5c\5c`_.zbc@="	/media/p):9xyax	2314	-		bax&`_.zbc@=
+desktop	"/media/p,?,x" 1239 "yc\5c\5c`/a/b))-%%h"	/media/p,?,x	1239	yc`/a/b))-%h
+desktop	"/media/p,?,x" 1760 "" "/_a&]}" ! "'ñ*=\5c\5c"b0_"	/media/p,?,x	1760		/_a&]}	!	'ñ*="b0_
+desktop	"/media/p,?,x" 1837 "\5c\5c$\5c\5c$([# +" ,[ "x.>@" "\5c\5c$HOME%%%%\5c\5c\5c\5cn" "'\5c\5c\5c\5c''\5c\5c\5c\5c%%^\5c\5c\5c\5cn "	/media/p,?,x	1837	$$([# +	,[	x.>@	$HOME%%\5cn	'\5c''\5c%^\5cn 
+desktop	"/media/p-9-^*??'\5c\5c\5c\5c''\5c\5c${HOME}x" 544 ":%%%%\5c\5c\5c\5c\5c\5c\5c\5c" -c9 --x=	/media/p-9-^*??'\5c''${HOME}x	544	:%%\5c\5c	-c9	--x=
+desktop	"/media/p0b9*x" 1185 "b:;/a/b_a/aya-" "/z.\5c\5c\5c\5c%%"	/media/p0b9*x	1185	b:;/a/b_a/aya-	/z.\5c%
+desktop	"/media/p0y\5c\5c`x" 1652 "*\5c\5c$\5c\5c$>:" "a--x=\5c\5c\5c\5cn'\5c\5c\5c\5c''" { " ;%%d\5c\5c$HOME"	/media/p0y`x	1652	*$$>:	a--x=\5cn'\5c''	{	 ;%d$HOME
+desktop	"/media/p9a0* \5c\5c$x" 839 "%%'\5c\5c\5c\5c''" 字 "%%d.9a?" "%%%%\5c\5c"" "\5c\5c\5c\5cx41 ;"	/media/p9a0* $x	839	%'\5c''	字	%d.9a?	%%"	\5cx41 ;
+desktop	"/media/p:;x" 1274 ]b-	/media/p:;x	1274	]b-
+desktop	"/media/p:\5c\5c$HOME\5c\5c$]c9ax" 1042 "zbxb.c?"	/media/p:$HOME$]c9ax	1042	zbxb.c?
+desktop	"/media/p;x" 165 "\5c\5c\5c\5c\5c\5c\5c\5c){0"	/media/p;x	165	\5c\5c){0
+desktop	"/media/p<0ac\5c\5c\5c\5cx41 x" 1514 "?</)" "*\5c\5c$HOME:%%d]" ! = , "\5c\5c$HOME/xyay0\5c\5c\5c\5c"	/media/p<0ac\5cx41 x	1514	?</)	*$HOME:%d]	! =	,	$HOME/xyay0\5c
+desktop	"/media/p<0ac\5c\5c\5c\5cx41 x" 2287 "/}<y\5c\5c\5c\5c%%*^" "xx9|}\5c\5c$\5c\5c$字bx" " '_b9~" "" "/_\5c\5c"\5c\5c\5c\5c\5c\5c\5c\5c字[/c"	/media/p<0ac\5cx41 x	2287	/}<y\5c%*^	xx9|}$$字bx	 '_b9~		/_"\5c\5c字[/c
+desktop	"/media/p<y::x" 514	/media/p<y::x	514
+desktop	"/media/p>\5c\5c"-9zx" 2201	/media/p>"-9zx	2201
+desktop	"/media/p>\5c\5c"-9zx" 2699 %%d@{, "./a/b/z/\5c\5c\5c\5c" "^%%09z \5c\5c$\5c\5c$" ""	/media/p>"-9zx	2699	%d@{,	./a/b/z/\5c	^%09z $$	
+desktop	"/media/p>\5c\5c"-9zx" 539 "%%{\5c\5c`" "\5c\5c\5c\5c\5c\5c\5c\5c " "\5c\5c\5c\5c%%)-0b\5c\5c${HOME}zz," "\5c\5c\5c\5c, ;a9/" "<"	/media/p>"-9zx	539	%{`	\5c\5c 	\5c%)-0b${HOME}zz,	\5c, ;a9/	<
+desktop	"/media/p?x" 1105 "a\5c\5c" "	/media/p?x	1105	a" 
+desktop	"/media/p?x" 1312	/media/p?x	1312
+desktop	"/media/p\5c\5c"[-+}@x" 199	/media/p"[-+}@x	199
+desktop	"/media/p\5c\5c$HOMEx" 1269 "\5c\5c${HOME}\5c\5c\5c\5cn0#ñ" "y|- ;]" ""	/media/p$HOMEx	1269	${HOME}\5cn0#ñ	y|- ;]	
+desktop	"/media/p\5c\5c$HOMEx" 2717 " \5c\5c\5c\5cx41+:" "\5c\5c$\5c\5c$\5c\5c\5c\5c\5c\5c\5c\5c-9x =>"	/media/p$HOMEx	2717	 \5cx41+:	$$\5c\5c-9x =>
+desktop	"/media/p\5c\5c$\5c\5c$bba-x" 1983 "_a./a/b " " ;xc>%%h%%h_y9" "\5c\5c\5c\5cn" 9._/a/b	/media/p$$bba-x	1983	_a./a/b 	 ;xc>%h%h_y9	\5cn	9._/a/b
+desktop	"/media/p\5c\5c$\5c\5c$yx.ñx" 1761 "-\5c\5c\5c\5cn \5c\5c$HOME)"	/media/p$$yx.ñx	1761	-\5cn $HOME)
+desktop	"/media/p\5c\5c$x" 2119 ""	/media/p$x	2119	
+desktop	"/media/p\5c\5c$xcx" 2429 /a.字^! "];z.!\5c\5c$0..yab" "} " "\5c\5c\5c\5c\5c\5c\5c\5cx41/a/b<-.x\5c\5c\5c\5cn"	/media/p$xcx	2429	/a.字^!	];z.!$0..yab	} 	\5c\5cx41/a/b<-.x\5cn
+desktop	"/media/p\5c\5c$xcx" 2886 0.y :y_z--x=-a "ñ<_z_c&,"	/media/p$xcx	2886	0.y :y_z--x=-a	ñ<_z_c&,
+desktop	"/media/p\5c\5c${HOME}} 'xb''x" 1446 "y/<%%h0._}<\5c\5c\5c\5c" " !\5c\5c"" " *" "\5c\5c\5c\5c%%-zb09\5c\5c\5c\5c" "*"	/media/p${HOME}} 'xb''x	1446	y/<%h0._}<\5c	 !"	 *	\5c%-zb09\5c	*
+desktop	"/media/p\5c\5c${HOME}} 'xb''x" 672	/media/p${HOME}} 'xb''x	672
+desktop	"/media/p\5c\5c$}x" 1874 %%d "{{<+" "\5c\5c\5c\5c[}a_" "(  \5c\5c""	/media/p$}x	1874	%d	{{<+	\5c[}a_	(  "
+desktop	"/media/p\5c\5c\5c\5c\5c\5c\5c\5c\5c\5c\5c\5cx41x" 1092 "bb.-\5c\5c\5c\5c:" "<%%d0z\5c\5c$\5c\5c$\5c\5c$\5c\5c$ " "&<." "ac9&}\5c\5c${HOME}xz/;\5c\5c$"	/media/p\5c\5c\5cx41x	1092	bb.-\5c:	<%d0z$$$$ 	&<.	ac9&}${HOME}xz/;$
+desktop	"/media/p\5c\5c\5c\5cn,.\5c\5c$\5c\5c$]~x" 2053 "%%/a/by*z/x\5c\5c$HOME" +[	/media/p\5cn,.$$]~x	2053	%/a/by*z/x$HOME	+[
+desktop	"/media/p\5c\5c\5c\5cn,.\5c\5c$\5c\5c$]~x" 649	/media/p\5cn,.$$]~x	649
+desktop	"/media/p\5c\5c\5c\5cn\5c\5c"x" 1377 "?~<" ""	/media/p\5cn"x	1377	?~<	
+desktop	"/media/p\5c\5c\5c\5cn\5c\5c"x" 184 " "	/media/p\5cn"x	184	 
+desktop	"/media/p\5c\5c\5c\5cn\5c\5c\5c\5cx41 ;.x" 1343	/media/p\5cn\5cx41 ;.x	1343
+desktop	"/media/p\5c\5c\5c\5cnx" 582 "^@\5c\5c$;" "0\5c\5c\5c\5c%%ac%%" ",\5c\5c\5c\5c--\5c\5c\5c\5cn!_c\5c\5c\5c\5c" "<%%d%%yb^" "%%h ;x字00."	/media/p\5cnx	582	^@$;	0\5c%ac%	,\5c--\5cn!_c\5c	<%d%yb^	%h ;x字00.
+desktop	"/media/p\5c\5c\5c\5cnñ+&字&bx" 2311 "--a<\5c\5c\5c\5c%%0.b=" " y-_!-" /a/bzaa^ñ "--x=%%%%a_y\5c\5c\5c\5cn09b"	/media/p\5cnñ+&字&bx	2311	--a<\5c%0.b=	 y-_!-	/a/bzaa^ñ	--x=%%a_y\5cn09b
+desktop	"/media/p\5c\5c\5c\5cx41c_b\5c\5c$\5c\5c$c\5c\5c`\5c\5c\5c\5cx" 1973 ]__ "%%hy\5c\5c`  \5c\5c` ;"	/media/p\5cx41c_b$$c`\5cx	1973	]__	%hy`  ` ;
+desktop	"/media/p\5c\5c`'+字\5c\5c$HOME\5c\5c${HOME}x" 218 " \5c\5c\5c\5c%%*=#.a" aa	/media/p`'+字$HOME${HOME}x	218	 \5c%*=#.a	aa
+desktop	"/media/p\5c\5c`aybx" 2669 "!~" "ñ\5c\5c${HOME}\5c\5c\5c\5cn+  by"	/media/p`aybx	2669	!~	ñ${HOME}\5cn+  by
+desktop	"/media/p]'+\5c\5c${HOME}x" 1097 "\5c\5c\5c\5cx41" -_a-_%%hc0z "  c0\5c\5c\5c\5c\5c\5c\5c\5czy_" "" "\5c\5c"(^9a0@%%%%"	/media/p]'+${HOME}x	1097	\5cx41	-_a-_%hc0z	  c0\5c\5czy_		"(^9a0@%%
+desktop	"/media/p]'+\5c\5c${HOME}x" 1806 "%%/a/b=a\5c\5c\5c\5cn" "\5c\5c`ax.x="	/media/p]'+${HOME}x	1806	%/a/b=a\5cn	`ax.x=
+desktop	"/media/p]<x" 267	/media/p]<x	267
+desktop	"/media/p]ñ)yy-x" 2671 "\5c\5c$HOME!-+" "" "%%x~" "./a/b("	/media/p]ñ)yy-x	2671	$HOME!-+		%x~	./a/b(
+desktop	"/media/p]ñ)yy-x" 2908 "#-\5c\5c\5c\5c\5c\5c\5c\5c-_"	/media/p]ñ)yy-x	2908	#-\5c\5c-_
+desktop	"/media/p^ \5c\5c$x" 2402 "@/a/b \5c\5c\5c\5c%%}" @..x%%d x-/	/media/p^ $x	2402	@/a/b \5c%}	@..x%d	x-/
+desktop	"/media/p^ \5c\5c$x" 2763 "?" "(/a/b"	/media/p^ $x	2763	?	(/a/b
+desktop	"/media/p_a|'xx" 2373 "%%%%<\5c\5c\5c\5c%%%%0a\5c\5c$HOME"	/media/p_a|'xx	2373	%%<\5c%%0a$HOME
+desktop	"/media/paba-_x>c_c\5c\5c\5c\5cx" 1396 "^z_=za.\5c\5c\5c\5cn}" "\5c\5c$\5c\5c$字 \5c\5c\5c\5c%%]" %%%%}	/media/paba-_x>c_c\5cx	1396	^z_=za.\5cn}	$$字 \5c%]	%%}
+desktop	"/media/paba-_x>c_c\5c\5c\5c\5cx" 1805 "^\5c\5c$HOME]" "#" ""	/media/paba-_x>c_c\5cx	1805	^$HOME]	#	
+desktop	"/media/paba-_x>c_c\5c\5c\5c\5cx" 2549 -%%%% "~+y/\5c\5c\5c\5c/a/bb'"	/media/paba-_x>c_c\5cx	2549	-%%	~+y/\5c/a/bb'
+desktop	"/media/pazx<x" 1914 "%%d:#\5c\5c\5c\5c\5c\5c\5c\5c]^%%d"	/media/pazx<x	1914	%d:#\5c\5c]^%d
+desktop	"/media/pb0\5c\5c"c*<\5c\5c\5c\5cx41xz0x" 2888 "|}\5c\5c\5c\5c%%"	/media/pb0"c*<\5cx41xz0x	2888	|}\5c%
+desktop	"/media/pcba>x" 2299 "\5c\5c\5c\5cx41 9z}" b: "(\5c\5c\5c\5c%%" " \5c\5c\5c\5c\5c\5c\5c\5c[--y%%h"	/media/pcba>x	2299	\5cx41 9z}	b:	(\5c%	 \5c\5c[--y%h
+desktop	"/media/pz-cb-?x" 1034 %%%%z.zx/x "?" "?,\5c\5c${HOME}\5c\5c\5c\5cn" "{ax9'\5c\5c\5c\5c''\5c\5c\5c\5c^" "a99cc%%h\5c\5c\5c\5c\5c\5c\5c\5c"	/media/pz-cb-?x	1034	%%z.zx/x	?	?,${HOME}\5cn	{ax9'\5c''\5c^	a99cc%h\5c\5c
+desktop	"/media/pz-cb-?x" 1970	/media/pz-cb-?x	1970
+desktop	"/media/pz~x" 2229	/media/pz~x	2229
+desktop	"/media/pz~x" 2697   " %%%%-zzbx0\5c\5c${HOME}9" "" "\5c\5c\5c\5c%% " "xb%%d'a0"	/media/pz~x	2697	 	 %%-zzbx0${HOME}9		\5c% 	xb%d'a0
+desktop	"/media/p{(bx" 1154 "ñ@>" 9/ "c- ;" "~ '@x_/\5c\5c\5c\5cx41"	/media/p{(bx	1154	ñ@>	9/	c- ;	~ '@x_/\5cx41
+desktop	"/media/p{c.\5c\5c\5c\5cx41x" 1322	/media/p{c.\5cx41x	1322
+desktop	"/media/p|\5c\5c"x" 293 " z0x.[/a/b-" "" "b\5c\5c\5c\5cx41,字 " "" _xx	/media/p|"x	293	 z0x.[/a/b-		b\5cx41,字 		_xx
+desktop	"/media/p|\5c\5c"x" 297 "<" "ñ%%%%:#" /-x "%%%%*." {b.--x=	/media/p|"x	297	<	ñ%%:#	/-x	%%*.	{b.--x=
+desktop	"/media/p|\5c\5c"x" 534 "\5c\5c${HOME}"	/media/p|"x	534	${HOME}
+desktop	"/media/p|c0aabx" 2596 "\5c\5c\5c\5c" "字\5c\5c\5c\5cn" "\5c\5c\5c\5c\5c\5c\5c\5c" " x_" "0z_0x.~,%%d-yb"	/media/p|c0aabx	2596	\5c	字\5cn	\5c\5c	 x_	0z_0x.~,%d-yb
+desktop	"/media/p~\5c\5c$\5c\5c`:abx" 2075 "\5c\5c\5c\5c)" "--x=.-\5c\5c${HOME}x//" "#/9(/a/b" "" /a/b -a	/media/p~$`:abx	2075	\5c)	--x=.-${HOME}x//	#/9(/a/b		/a/b -a
+desktop	"/media/p ñ[cy&,9x" 1904 @  [c_[	/media/p ñ[cy&,9x	1904	@ 	[c_[
+desktop	"/media/p ñ[cy&,9x" 2807 "_bz%%%%\5c\5c$HOME" ")" "<'\5c\5c\5c\5c''/a/b\5c\5c$HOME^\5c\5c$HOME" "0/ \5c\5c\5c\5cn~"	/media/p ñ[cy&,9x	2807	_bz%%$HOME	)	<'\5c''/a/b$HOME^$HOME	0/ \5cn~
+desktop	"/media/p ñ[cy&,9x" 715 "=\5c\5c\5c\5c\5c\5c\5c\5c\5c\5c${HOME}" "'\5c\5c\5c\5c''/a/b\5c\5c\5c\5c >" "" y[, {%%d%%h	/media/p ñ[cy&,9x	715	=\5c\5c${HOME}	'\5c''/a/b\5c >		y[,	{%d%h
+desktop	"/media/pñ \5c\5c$HOME\5c\5c${HOME}<[x" 234 /a/b/a/b: "-%%%%\5c\5c\5c\5cn\5c\5c\5c\5c\5c\5c\5c\5c/y\5c\5c\5c\5cn" "_b\5c\5c\5c\5c%%d)\5c\5c$\5c\5c$"	/media/pñ $HOME${HOME}<[x	234	/a/b/a/b:	-%%\5cn\5c\5c/y\5cn	_b\5c%d)$$
+desktop	"/media/p字;x" 1427 "#yz\5c\5c`,ya" "" "@'\5c\5c\5c\5c''\5c\5c${HOME}<?%%d#" ,[z "0*a_%%dax/'\5c\5c\5c\5c''"	/media/p字;x	1427	#yz`,ya		@'\5c''${HOME}<?%d#	,[z	0*a_%dax/'\5c''
+desktop	"/media/p字a<\5c\5c${HOME}x" 870	/media/p字a<${HOME}x	870
+desktop	/media/args 402	/media/args	402
+desktop	/media/p+y.0 ,xx 720 [:ñ "&@0" +	/media/p+y.0 ,xx	720	[:ñ	&@0	+
+desktop	/media/p,ñcx 1991 /-b ">" "?"	/media/p,ñcx	1991	/-b	>	?
+desktop	/media/p,ñcx 263 @ "&" x/y " ;+"	/media/p,ñcx	263	@	&	x/y	 ;+
+desktop	/media/p-abbx 1745 zb_: "/a/b\5c\5c\5c\5c\5c\5c\5c\5c~"	/media/p-abbx	1745	zb_:	/a/b\5c\5c~
+desktop	/media/p-abbx 2794 "" "zy-\5c\5c"ñ" "\5c\5c\5c\5cx41c_c\5c\5c$\5c\5c$"	/media/p-abbx	2794		zy-"ñ	\5cx41c_c$$
+desktop	/media/p-x 2624 "->\5c\5c\5c\5c'" zz-^ /-y-z "\5c\5c$/a/b\5c\5c$\5c\5c$"	/media/p-x	2624	->\5c'	zz-^	/-y-z	$/a/b$$
+desktop	/media/p-x 662 "\5c\5c\5c\5c|"	/media/p-x	662	\5c|
+desktop	/media/p9by0x 1536 "~%%],\5c\5c\5c\5cn\5c\5c\5c\5c%%<" "z ^\5c\5c$ {" ".-\5c\5c$HOME\5c\5c\5c\5cx41"	/media/p9by0x	1536	~%],\5cn\5c%<	z ^$ {	.-$HOME\5cx41
+desktop	/media/p9by0x 2911	/media/p9by0x	2911
+desktop	/media/p^-x9!x 1261 "'%%d\5c\5c"" ^00_:	/media/p^-x9!x	1261	'%d"	^00_:
+desktop	/media/p^-x9!x 1856	/media/p^-x9!x	1856
+desktop	/media/p_,x 1930 "<" "\5c\5c\5c\5cn--x=\5c\5c$\5c\5c$\5c\5c`,"	/media/p_,x	1930	<	\5cn--x=$$`,
+desktop	/media/p_9b+cx0x 2451	/media/p_9b+cx0x	2451
+desktop	/media/p_9b+cx0x 2534 /%%d "a\5c\5c`];.b'\5c\5c\5c\5c''+" "__|" ""	/media/p_9b+cx0x	2534	/%d	a`];.b'\5c''+	__|	
+desktop	/media/p_9y0c,-x 1444 "%%hya\5c\5c$HOME" yc_9a%%zzb+ "'\5c\5c\5c\5c''\5c\5c$\5c\5c$>"	/media/p_9y0c,-x	1444	%hya$HOME	yc_9a%zzb+	'\5c''$$>
+desktop	/media/p__ .zx 2513 @ "@ ))\5c\5c\5c\5cn" "\5c\5c$\5c\5c$%% /a/b" "0zy/*"	/media/p__ .zx	2513	@	@ ))\5cn	$$% /a/b	0zy/*
+desktop	/media/p__ .zx 411 "{-&\5c\5c\5c\5c\5c\5c\5c\5c\5c\5c`" "" ""	/media/p__ .zx	411	{-&\5c\5c`		
+desktop	/media/p_x 1993 ",?ac" "\5c\5c"" x	/media/p_x	1993	,?ac	"	x
+desktop	/media/pa_ x 1456 "" "<\5c\5c\5c\5c" { 	/media/pa_ x	1456		<\5c	{ 
+desktop	/media/pa_ x 732 " ;," "" "=ab9b0\5c\5c\5c\5c%%-z-?\5c\5c\5c\5c" "x?{[/z>%%d"	/media/pa_ x	732	 ;,		=ab9b0\5c%-z-?\5c	x?{[/z>%d
+desktop	/media/pbba.x 2427 }- "~yx<" "\5c\5c$\5c\5c$/x{~" ";"	/media/pbba.x	2427	}-	~yx<	$$/x{~	;
+desktop	/media/pc_x 2618 "--x=\5c\5c$HOME09" "--x=)</a/b" "#" ">#0b99 " "\5c\5c\5c\5c\5c\5c\5c\5c^!"	/media/pc_x	2618	--x=$HOME09	--x=)</a/b	#	>#0b99 	\5c\5c^!
+desktop	/media/pca x99.x 2862 "" "_.za0\5cn" %% ", ;zy_"	/media/pca x99.x	2862		_.za0\0a	%	, ;zy_
+desktop	/media/px 1880 "b字;&" %%	/media/px	1880	b字;&	%
+desktop	/media/pyx 2487 "b-_;;" "0|"  "/%%d\5c\5c\5c\5cc9-\5c\5c$HOMEb"	/media/pyx	2487	b-_;;	0|		/%d\5cc9-$HOMEb
+desktop	/media/pyx 2937 "~-0\5c\5c\5c\5c%%~" "cy-bz]':"	/media/pyx	2937	~-0\5c%~	cy-bz]':
+desktop	/media/pza_x 1193 9_acñ "'\5c\5c\5c\5c''a/x00_. " = "y-x<y( z("	/media/pza_x	1193	9_acñ	'\5c''a/x00_. 	=	y-x<y( z(
+desktop	/media/pza_x 1200	/media/pza_x	1200
+desktop	/media/pza_x 2985 ";%%%%z<ñ" %%da}[ cb " x0'\5c\5c\5c\5c''#字"	/media/pza_x	2985	;%%z<ñ	%da}[ cb	 x0'\5c''#字
+desktop	/media/p}x 1347 "& \5c\5c$\5c\5c$ ;/b\5c\5c$HOME" ";/a/b%%d\5c\5c\5c\5c%%~|" ")" :{c.b	/media/p}x	1347	& $$ ;/b$HOME	;/a/b%d\5c%~|	)	:{c.b
+desktop	/media/p}x 1410 "9a< xy"	/media/p}x	1410	9a< xy
+desktop	/media/p9@x 322 9z@=b-0%%d "\5c\5c`" z0 "-zc;"	/media/p9@x	322	9z@=b-0%d	`	z0	-zc;
+desktop	/media/pñ99x 1567 "--x=%%d\5c\5c${HOME}" "" ] ""	/media/pñ99x	1567	--x=%d${HOME}		]	
+crontab	'/media/p\0c ;\5c'\5c%'>-x' 787 '\5cx41x? '	/media/p\0c ;\5c%>-x	787	\5cx41x? 
+crontab	'/media/p\0d\5c''\5cñ-.0x' 804 -_ac0	/media/p\0d\5c\5cñ-.0x	804	-_ac0
+crontab	'/media/p\0f+'\5c%''\5c'',_a9'\5c''x' 1508	/media/p\0f+%',_a9'x	1508
+crontab	'/media/p\0f+'\5c%''\5c'',_a9'\5c''x' 2559 '' ']'	/media/p\0f+%',_a9'x	2559		]
+crontab	'/media/p\17=x' 354 b9	/media/p\17=x	354	b9
+crontab	'/media/p\1ax' 2489	/media/p\1ax	2489
+crontab	'/media/p\1b..x' 1822 '~\15 '\5c''0a0'	/media/p\1b..x	1822	~\15 '0a0
+crontab	'/media/p\1b..x' 1994 '=?' -/a/b	/media/p\1b..x	1994	=?	-/a/b
+crontab	'/media/p\1b..x' 2232 '' '(y' 'ay'\5c''\0d'\5c%'__090'	/media/p\1b..x	2232		(y	ay'\0d%__090
+crontab	'/media/p\1b..x' 287 'y'\5c%'d\13`$HOME字/0' '&&'	/media/p\1b..x	287	y%d\13`$HOME字/0	&&
+crontab	'/media/p\1f)x' 1360 '[z-@a[-\5cn' '' '`-' '^ '	/media/p\1f)x	1360	[z-@a[-\5cn		`-	^ 
+crontab	'/media/p x' 1548	/media/p x	1548
+crontab	'/media/p!.b9\1999z ;\5cx' 488 'b.@} ;\0d ' '^y?' '\1f' '${HOME}\5cn :'	/media/p!.b9\1999z ;\5cx	488	b.@} ;\0d 	^y?	\1f	${HOME}\5cn :
+crontab	'/media/p!]\01..ax' 2980 '?$\5c''\5c' : '0_$HOME(' ''\5c%'x-|c9"'	/media/p!]\01..ax	2980	?$\5c\5c	:	0_$HOME(	%x-|c9"
+crontab	'/media/p$$bba-x' 1492 c	/media/p$$bba-x	1492	c
+crontab	'/media/p$$bba-x' 703 '$HOME\1c$yy.'	/media/p$$bba-x	703	$HOME\1c$yy.
+crontab	'/media/p$HOME.9\10'\5c%'d0x' 1273 '' '&\5c''\5c|' ' '\5c%'h\19' ''\5c%'00 /a/b'	/media/p$HOME.9\10%d0x	1273		&\5c\5c|	 %h\19	%00 /a/b
+crontab	'/media/p$x' 1838 '= ;&`|\5c''\5c' '\10$$/a/b\5c'\5c%';{' '?}+' ')_zy[c/'	/media/p$x	1838	= ;&`|\5c\5c	\10$$/a/b\5c%;{	?}+	)_zy[c/
+crontab	'/media/p$xcx' 223 '9999'\5c%'h])'	/media/p$xcx	223	9999%h])
+crontab	'/media/p${HOME}.\5c''\5cx' 1014	/media/p${HOME}.\5c\5cx	1014
+crontab	'/media/p${HOME}} '\5c''xb'\5c'''\5c''x' 1828	/media/p${HOME}} 'xb''x	1828
+crontab	'/media/p$}x' 1422 '('\5c%'h[`' '' ';>:\10='	/media/p$}x	1422	(%h[`		;>:\10=
+crontab	'/media/p& --x=x' 2500 '/a/b]]\5cn$$'	/media/p& --x=x	2500	/a/b]]\5cn$$
+crontab	'/media/p'\5c%''\5c%'&z\5c}x' 234 '{9/x0${HOME}-!' ';' 'yzz$HOMEc^字c'	/media/p%%&z\5c}x	234	{9/x0${HOME}-!	;	yzz$HOMEc^字c
+crontab	'/media/p'\5c%''\5c%'&z\5c}x' 487	/media/p%%&z\5c}x	487
+crontab	'/media/p'\5c%''\5c%'&z\5c}x' 526	/media/p%%&z\5c}x	526
+crontab	'/media/p'\5c%''\5c%'&z\5c}x' 672 '**' '/_x\5c''\5c''\5c''\5c?x-' '@b ' /yx.b '*\5cn\100x_\5c''\5c'\5c%'_0'	/media/p%%&z\5c}x	672	**	/_x\5c\5c\5c\5c?x-	@b 	/yx.b	*\5cn\100x_\5c\5c%_0
+crontab	'/media/p'\5c%''\5c%'-ac${HOME}x' 1092 @	/media/p%%-ac${HOME}x	1092	@
+crontab	'/media/p'\5c%'h'\5c%'d[x' 1661 '`${HOME}//9$zyy9>' 'bb0&\0d"^-_0' x/ '-xx9${HOME})}_0' '$_c0'	/media/p%h%d[x	1661	`${HOME}//9$zyy9>	bb0&\0d"^-_0	x/	-xx9${HOME})}_0	$_c0
+crontab	'/media/p'\5c%'hñybcx' 1670	/media/p%hñybcx	1670
+crontab	'/media/p'\5c%'hñybcx' 576 ';' '|\04' '~;\12za'	/media/p%hñybcx	576	;	|\04	~;\12za
+crontab	'/media/p'\5c%'hñybcx' 612 \5c%--x= ''	/media/p%hñybcx	612	%--x=	
+crontab	'/media/p'\5c''\5c'\5c'''\5c''x' 133	/media/p'\5c''x	133
+crontab	'/media/p(c\5c'\5c%''\5c%'ab=x' 2543 '字$HOME.y-'\5c''\08' '0z-]' '~' '<'\5c''\5c'\5c'''\5c'' /._&' ' -0_:<'	/media/p(c\5c%%ab=x	2543	字$HOME.y-'\08	0z-]	~	<'\5c'' /._&	 -0_:<
+crontab	'/media/p(c_\03|@x' 1333 '9}z0cx\5c'\5c%'}=' '' c/b ''	/media/p(c_\03|@x	1333	9}z0cx\5c%}=		c/b	
+crontab	'/media/p({=[${HOME}x' 1773	/media/p({=[${HOME}x	1773
+crontab	'/media/p({\5cn<\5cn x' 81 'x9\15*by' b9a '/a/b['\5c%'h(&字' '`+@ñ' '\5cnb@"'	/media/p({\5cn<\5cn x	81	x9\15*by	b9a	/a/b[%h(&字	`+@ñ	\5cnb@"
+crontab	'/media/p)\1a:x' 2586	/media/p)\1a:x	2586
+crontab	'/media/p))x' 1782	/media/p))x	1782
+crontab	'/media/p))x' 771 '_b0@_\14"' '*ba,\5c'\5c%'' /bzb0\5c%\5c%	/media/p))x	771	_b0@_\14"	*ba,\5c%	/bzb0%%
+crontab	'/media/p,?,x' 2900 'b~]字' '.}$HOME^~' '\06<9~}\01' ''\5c'''	/media/p,?,x	2900	b~]字	.}$HOME^~	\06<9~}\01	'
+crontab	'/media/p,ñcx' 310 '\0c ;' '' '_  ;-_' 'z/.y_/z[' ',-x\0e'	/media/p,ñcx	310	\0c ;		_  ;-_	z/.y_/z[	,-x\0e
+crontab	'/media/p-\1dx' 2781 '' \5c%d/a/b\5c% '<\5c''\5c| ñ' '}'\5c%'h'\5c''\1f'	/media/p-\1dx	2781		%d/a/b%	<\5c\5c| ñ	}%h'\1f
+crontab	'/media/p-\1dx' 2845 '\14-\04\09>}' '--x= ;.c\5cnx\5cn' '0^ ;'\5c%'h' '-=",_.9a/' '"/ñ/y_'	/media/p-\1dx	2845	\14-\04\09>}	--x= ;.c\5cnx\5cn	0^ ;%h	-=",_.9a/	"/ñ/y_
+crontab	'/media/p--x=zyc'\5c''\5c'\5c'''\5c''^=.cx' 1468	/media/p--x=zyc'\5c''^=.cx	1468
+crontab	'/media/p--x=zyc'\5c''\5c'\5c'''\5c''^=.cx' 799 '/0{\12 /xc}' ''\5c%''\5c%'(x/'	/media/p--x=zyc'\5c''^=.cx	799	/0{\12 /xc}	%%(x/
+crontab	'/media/p-cc;\10x.y_zx$HOMEx' 1671 '0z<'	/media/p-cc;\10x.y_zx$HOMEx	1671	0z<
+crontab	'/media/p-{${HOME}=})\5cnx' 2164	/media/p-{${HOME}=})\5cnx	2164
+crontab	'/media/p0b9*x' 682 'z/a/b@{' ']?>\5c''\5cn,' '('\5c%'d' '^cb;)'\5c''\5c'\5c'''\5c'''	/media/p0b9*x	682	z/a/b@{	]?>\5c\5cn,	(%d	^cb;)'\5c''
+crontab	'/media/p9z_'\5c%'<--x=\5cx410yc\18x' 1505 '字/a/b0_y'\5c%'d--x=' '\1a ;{90${HOME}\5c'	/media/p9z_%<--x=\5cx410yc\18x	1505	字/a/b0_y%d--x=	\1a ;{90${HOME}\5c
+crontab	'/media/p9z_'\5c%'<--x=\5cx410yc\18x' 1897	/media/p9z_%<--x=\5cx410yc\18x	1897
+crontab	'/media/p:--x='\5c%'h-_字'\5c%'x' 130 '*'	/media/p:--x=%h-_字%x	130	*
+crontab	'/media/p:--x='\5c%'h-_字'\5c%'x' 2297 'yx/ñ'\5c%''\5c%'' '' ')\5cx41(' '*b-y|['	/media/p:--x=%h-_字%x	2297	yx/ñ%%		)\5cx41(	*b-y|[
+crontab	'/media/p<0ac\5cx41 x' 512 'b${HOME} .c9[ ' '00]!'\5c''\5c'\5c'''\5c''_9' ' ' '>+\15"[=.'	/media/p<0ac\5cx41 x	512	b${HOME} .c9[ 	00]!'\5c''_9	 	>+\15"[=.
+crontab	'/media/p<x' 2262 '?'\5c''\5c'\5c'''\5c''\5c''\5c'	/media/p<x	2262	?'\5c''\5c\5c
+crontab	'/media/p>&'\5c'''\5c''-x' 2019 'ñ[+,\13'\5c%''\5c%'{' 'ñ\5c''\5c' '\5c' ')|\18' 0yb/9cx	/media/p>&''-x	2019	ñ[+,\13%%{	ñ\5c\5c	\5c	)|\18	0yb/9cx
+crontab	'/media/p>&'\5c'''\5c''-x' 2266 '~--x=' '^90z-z'\5c%''\5c%''\5c''' ''	/media/p>&''-x	2266	~--x=	^90z-z%%'	
+crontab	'/media/p>&}]a9<x' 2153 '>\5cx41!$'	/media/p>&}]a9<x	2153	>\5cx41!$
+crontab	'/media/p?x' 2104 '\5c''\5ca./\5c < 0c9' ''\5c''\5c'\5c'''\5c''\06z-y0y. <\18'	/media/p?x	2104	\5c\5ca./\5c < 0c9	'\5c''\06z-y0y. <\18
+crontab	'/media/p@${HOME}]\0f$'\5c%'x' 2445 '+$.' '{$x.-:aa\5c' '}z>:> ' '\1d=[${HOME}' ':\5c'	/media/p@${HOME}]\0f$%x	2445	+$.	{$x.-:aa\5c	}z>:> 	\1d=[${HOME}	:\5c
+crontab	'/media/p[\14_b_x' 1212 ''\5c%'}>' '\5cn9/.y'	/media/p[\14_b_x	1212	%}>	\5cn9/.y
+crontab	'/media/p[-y`\05(?x' 1090 '${HOME}+,a-?' ' +b.' '"' --x=_-:y ':_zy./b['	/media/p[-y`\05(?x	1090	${HOME}+,a-?	 +b.	"	--x=_-:y	:_zy./b[
+crontab	'/media/p[-y`\05(?x' 1840 '<' ''\5c%'`-:' '+)b/bñz- ' '^_b/'	/media/p[-y`\05(?x	1840	<	%`-:	+)b/bñz- 	^_b/
+crontab	'/media/p[-y`\05(?x' 1969 '$$'\5c''x$字9'	/media/p[-y`\05(?x	1969	$$'x$字9
+crontab	'/media/p[-y`\05(?x' 2516 '\04\5cn,\12\5c' \5c%a9	/media/p[-y`\05(?x	2516	\04\5cn,\12\5c	%a9
+crontab	'/media/p\5cn"x' 2390 ''\5c''\5c'\5c'''\5c''x_z$$\5cn-' '' '9bbx\5cn' '00ba_!字' '-ñ--x=\0c'\5c%''\5c%'9c'	/media/p\5cn"x	2390	'\5c''x_z$$\5cn-		9bbx\5cn	00ba_!字	-ñ--x=\0c%%9c
+crontab	'/media/p\5cn,.$$]~x' 420 '[(' '^"'	/media/p\5cn,.$$]~x	420	[(	^"
+crontab	'/media/p\5cnx' 1682 '?='\5c%''\5c%'9 ;\0c'	/media/p\5cnx	1682	?=%%9 ;\0c
+crontab	'/media/p\5cx' 1598 ' '\5c%'d&.0.' y	/media/p\5cx	1598	 %d&.0.	y
+crontab	'/media/p\5cx41`\0c\0dx' 2571 '\5cx41' '~$'	/media/p\5cx41`\0c\0dx	2571	\5cx41	~$
+crontab	'/media/p\5cx41 bx' 2633 ' =\0c}]'\5c%'d\09' 'ba<'	/media/p\5cx41 bx	2633	 =\0c}]%d\09	ba<
+crontab	'/media/p]ñ)yy-x' 1241 ''\5c%''\5c%'\5c'\5c%'= a>`' '-z'\5c%'\5c'\5c%'-' '?^9' '`^& b_'	/media/p]ñ)yy-x	1241	%%\5c%= a>`	-z%\5c%-	?^9	`^& b_
+crontab	'/media/p]ñ)yy-x' 1771 '' '_字' '.9x x'	/media/p]ñ)yy-x	1771		_字	.9x x
+crontab	'/media/p]ñ)yy-x' 2816 ' ;"' '' ''\5c''\5c'\5c'''\5c''>bx-' '>"${HOME}$$' ''	/media/p]ñ)yy-x	2816	 ;"		'\5c''>bx-	>"${HOME}$$	
+crontab	'/media/p]ñ)yy-x' 2933 '' @	/media/p]ñ)yy-x	2933		@
+crontab	'/media/p^(x' 1285	/media/p^(x	1285
+crontab	'/media/p^-x9!x' 2805	/media/p^-x9!x	2805
+crontab	'/media/p_y${HOME},|^x' 2532	/media/p_y${HOME},|^x	2532
+crontab	'/media/p`'\5c''+字$HOME${HOME}x' 2737 ' _c_'\5c%''\5c%'\5cn _0_]' z_@	/media/p`'+字$HOME${HOME}x	2737	 _c_%%\5cn _0_]	z_@
+crontab	'/media/pa_ x' 2969 '字z\5c_9\5cn--x=/a/b'	/media/pa_ x	2969	字z\5c_9\5cn--x=/a/b
+crontab	'/media/pa_ x' 933 ' ~?$HOME--x=-'	/media/pa_ x	933	 ~?$HOME--x=-
+crontab	'/media/paa\0f,,xx' 1725 '\5c''\5c(/' '[\5c'	/media/paa\0f,,xx	1725	\5c\5c(/	[\5c
+crontab	'/media/paa\0f,,xx' 198 'z' ''	/media/paa\0f,,xx	198	z	
+crontab	'/media/pazx<x' 2617 '`字/a/b\5c'\5c%''\5c%'h' '' '\1d-'	/media/pazx<x	2617	`字/a/b\5c%%h		\1d-
+crontab	'/media/pb_c\5c'\5c%'$HOME{x' 2949 ',._ñ,[' ')bz\12(<' + '\1e' '$$(:\04'	/media/pb_c\5c%$HOME{x	2949	,._ñ,[	)bz\12(<	+	\1e	$$(:\04
+crontab	'/media/pbb_>@x' 2263 '\5c~-' ''	/media/pbb_>@x	2263	\5c~-	
+crontab	'/media/pc._9:-a\08?x' 1985 '\18-_.@/a/b;' '' '\5c''\5cxy-xy;{\5cn' '' c.	/media/pc._9:-a\08?x	1985	\18-_.@/a/b;		\5c\5cxy-xy;{\5cn		c.
+crontab	'/media/pca x99.x' 1294 '==/a/by-'	/media/pca x99.x	1294	==/a/by-
+crontab	'/media/px.字zz'\5c%'0.x0x' 1233 'y'\5c''\5c'\5c'''\5c'''\5c%'dc9_'\5c''\5c'\5c'''\5c''' '<_.x*+'	/media/px.字zz%0.x0x	1233	y'\5c''%dc9_'\5c''	<_.x*+
+crontab	'/media/px.字zz'\5c%'0.x0x' 729 '~ñ${HOME}--x='\5c%'!' '\5c''\5cn\5cx41'\5c%''\5c%''	/media/px.字zz%0.x0x	729	~ñ${HOME}--x=%!	\5c\5cn\5cx41%%
+crontab	'/media/px9\10c\5c'\5c%'|\0d:x' 2360 '' 'a9*$00añ,9b' '' ''\5c%'h>;\5c''\5c''\5c' '$HOME@'	/media/px9\10c\5c%|\0d:x	2360		a9*$00añ,9b		%h>;\5c\5c\5c	$HOME@
+crontab	'/media/pz-cb-?x' 219 '\5cx41' ',$_ a\5c''\5c' '\5c'\5c%'(0y<>' 'c.b  ;\5c">' '^\06\02$$`'	/media/pz-cb-?x	219	\5cx41	,$_ a\5c\5c	\5c%(0y<>	c.b  ;\5c">	^\06\02$$`
+crontab	'/media/pz_a.'\5c%'d:~x' 2921 +z9/--x= '^x-c0'	/media/pz_a.%d:~x	2921	+z9/--x=	^x-c0
+crontab	'/media/pz_~y--x' 254	/media/pz_~y--x	254
+crontab	'/media/p{x' 2971 '' '\5c''\5c~\14@' 'za\0c字:-90'	/media/p{x	2971		\5c\5c~\14@	za\0c字:-90
+crontab	'/media/p|'\5c%'<_\5c {x' 535 ')/._ y\5cx41\5cn' '0!0y*' '\5cn字'	/media/p|%<_\5c {x	535	)/._ y\5cx41\5cn	0!0y*	\5cn字
+crontab	'/media/p}\15字0bz(x' 2184 ')\0b\0f_0' ''\5c%'d.x&字-;' '' '_x\5c''\5c' '?cby`'\5c%'hb0z}'	/media/p}\15字0bz(x	2184	)\0b\0f_0	%d.x&字-;		_x\5c\5c	?cby`%hb0z}
+crontab	'/media/p};x' 835 '~' '"}'\5c%'d\15>' '' 'x/0{&!yb'	/media/p};x	835	~	"}%d\15>		x/0{&!yb
+crontab	'/media/p9@x' 2196	/media/p9@x	2196
+crontab	'/media/p@?\170c!x' 1124 'y\5c'\5c%'' '&ñ'\5c%'hy=' '' \5c%\5c% ''	/media/p@?\170c!x	1124	y\5c%	&ñ%hy=		%%	
+crontab	'/media/p@?\170c!x' 2688 '-. (\5cx41$$}' 'y0-\5cx41'\5c%'~c-a'	/media/p@?\170c!x	2688	-. (\5cx41$$}	y0-\5cx41%~c-a
+crontab	'/media/pc\17x' 857 'ñ]'	/media/pc\17x	857	ñ]
+crontab	'/media/p字;x' 1750 '/\0d '	/media/p字;x	1750	/\0d 
+crontab	'/media/p字a<${HOME}x' 1774 ''	/media/p字a<${HOME}x	1774	
+crontab	/media/args 188 ''	/media/args	188	
+crontab	/media/p+x 455	/media/p+x	455
+crontab	/media/p-abbx 2765	/media/p-abbx	2765
+crontab	/media/p-x 2264 '\5c'\5c%'_z-b\5c'\5c%'aac\17'\5c%'d' '/0;.a'\5c%'&' '$HOME00ñ[$' 9y '@!?`\1b'	/media/p-x	2264	\5c%_z-b\5c%aac\17%d	/0;.a%&	$HOME00ñ[$	9y	@!?`\1b
+crontab	/media/p-x 2482 '' '${HOME}(-ab]}|'\5c%'d' '' '} ' '\11^字+&'	/media/p-x	2482		${HOME}(-ab]}|%d		} 	\11^字+&
+crontab	/media/p\5c%.yx0x 2294 '*a.@' b_9 '' '\07z\5c/a/b&'	/media/p%.yx0x	2294	*a.@	b_9		\07z\5c/a/b&
+crontab	/media/p\5c%.yx0x 87 '|,\15' '(\5cx41x\1f`\01' ' ;0:"' '/x_ 0_z}?'	/media/p%.yx0x	87	|,\15	(\5cx41x\1f`\01	 ;0:"	/x_ 0_z}?
+crontab	/media/p\5c%d\5c%x 238 'c0/>ñ>'\5c''\5c'\5c'''\5c''' '\5c' '' '=<ab!xa0{'	/media/p%d%x	238	c0/>ñ>'\5c''	\5c		=<ab!xa0{
+crontab	/media/p_,x 966 '[.&'	/media/p_,x	966	[.&
+crontab	/media/p_.\5c%h,z@x 122 ''\5c'''\5c'' ; ;;cz_' '\16ñ9azyx' '\03.99_b$'	/media/p_.%h,z@x	122	'' ; ;;cz_	\16ñ9azyx	\03.99_b$
+crontab	/media/p_9b+cx0x 1576 '--x=\15}' '--x=yxz($'	/media/p_9b+cx0x	1576	--x=\15}	--x=yxz($
+crontab	/media/p_x 583 ';x/:|$HOME ;'	/media/p_x	583	;x/:|$HOME ;
+crontab	/media/px 112 '0c-?*' '\13 \0exbb|'	/media/px	112	0c-?*	\13 \0exbb|
+crontab	/media/px 394 '{aa'\5c''\5c'\5c'''\5c''b!' '.xz./b](cyc'\5c%'h'	/media/px	394	{aa'\5c''b!	.xz./b](cyc%h
+crontab	/media/pyx 1352 '\1a'\5c''xzxzac'	/media/pyx	1352	\1a'xzxzac
+crontab	/media/pyx 1879	/media/pyx	1879
+shell	'/media/p\0b:x' 2226 'zz_-_字(_"' '$$'	/media/p\0b:x	2226	zz_-_字(_"	$$
+shell	'/media/p\0b:x' 59 ' ñ{--x= ' 'ñ%h9c0|_z' '9a-z0/z|\1f' '&z-%%}x90a'	/media/p\0b:x	59	 ñ{--x= 	ñ%h9c0|_z	9a-z0/z|\1f	&z-%%}x90a
+shell	'/media/p\0dz9x' 2421 ' ;'\5c''\5c'\5c'''\5c''(;&' '\5c\5c'	/media/p\0dz9x	2421	 ;'\5c''(;&	\5c\5c
+shell	'/media/p\0dz9x' 332 '~^%%' '#.z$'	/media/p\0dz9x	332	~^%%	#.z$
+shell	'/media/p\19]x' 1330 '*\19bc)--x=9_ ' '\02 ;\09ñ' '$HOME);'	/media/p\19]x	1330	*\19bc)--x=9_ 	\02 ;\09ñ	$HOME);
+shell	'/media/p ;9$${HOME}cbax' 2570 '' ''	/media/p ;9$${HOME}cbax	2570		
+shell	'/media/p ;9$${HOME}cbax' 759 '' '$HOME%%%d\5c%;#|' '?;-9*\07x' '\13-!\5cx41 '\5c''' ''	/media/p ;9$${HOME}cbax	759		$HOME%%%d\5c%;#|	?;-9*\07x	\13-!\5cx41 '	
+shell	'/media/p \5c%\5cn_x' 1468 '%%9/a-)/a/b$' zya-9a/	/media/p \5c%\5cn_x	1468	%%9/a-)/a/b$	zya-9a/
+shell	'/media/p \5c%\5cn_x' 513	/media/p \5c%\5cn_x	513
+shell	'/media/p x' 107 '' 'cb_字' '\1cbz\5c'	/media/p x	107		cb_字	\1cbz\5c
+shell	'/media/p x' 2149 '(\0b>{0_'	/media/p x	2149	(\0b>{0_
+shell	'/media/p!\020$ x' 2239	/media/p!\020$ x	2239
+shell	'/media/p"@x' 2327 '\5c%9'	/media/p"@x	2327	\5c%9
+shell	'/media/p"@x' 2832 '=\5c%%$'	/media/p"@x	2832	=\5c%%$
+shell	'/media/p"[-+}@x' 1424 'b'\5c''\5c'\5c'''\5c''a--x=-' '$\5c%{' --x=y0 '9a\5cn by${HOME}'	/media/p"[-+}@x	1424	b'\5c''a--x=-	$\5c%{	--x=y0	9a\5cn by${HOME}
+shell	'/media/p#x' 2503 ',x/$HOME c.|'\5c''' '(?%d&>}' 'y+(/0%%'	/media/p#x	2503	,x/$HOME c.|'	(?%d&>}	y+(/0%%
+shell	'/media/p$$yx.ñx' 983 '' ')`/a/b/"z/a' '\5cn' '`\5c\5c$'	/media/p$$yx.ñx	983		)`/a/b/"z/a	\5cn	`\5c\5c$
+shell	'/media/p%h$HOMEx' 2562 ''	/media/p%h$HOMEx	2562	
+shell	'/media/p& --x=x' 2373 '"' '`a_cxby'\5c''--x=' '+}%h]' '  ' '}9z0/{{]%h'	/media/p& --x=x	2373	"	`a_cxby'--x=	+}%h]	  	}9z0/{{]%h
+shell	'/media/p'\5c''\5c'\5c'''\5c''\5c\5c$y9%dab*x' 1311 '-/_\5cn\5c%[9c!' '%%'\5c''\5c'\5c'''\5c''' '{'\5c''\5c'\5c'''\5c''@'	/media/p'\5c''\5c\5c$y9%dab*x	1311	-/_\5cn\5c%[9c!	%%'\5c''	{'\5c''@
+shell	'/media/p'\5c''\5c'\5c'''\5c''x' 10 yz '\05\5c+(ñ' '<$$'	/media/p'\5c''x	10	yz	\05\5c+(ñ	<$$
+shell	'/media/p(c_\03|@x' 153	/media/p(c_\03|@x	153
+shell	'/media/p))x' 1770 '_ab]\12${HOME}b/"(' '$$z9>0zy\5c\5c=:' '"\1f9_a' '' ''\5c'';y<cx\5cx41%d'	/media/p))x	1770	_ab]\12${HOME}b/"(	$$z9>0zy\5c\5c=:	"\1f9_a		';y<cx\5cx41%d
+shell	'/media/p)\5cx41+">)x' 1346 '"\05' '@%h\1e--x= ;b' ':<a-' '\11~'	/media/p)\5cx41+">)x	1346	"\05	@%h\1e--x= ;b	:<a-	\11~
+shell	'/media/p+-y9_.9\5cx41x' 2068 '' ']{`\5cn\5c\5c'\5c''\5c\5c'	/media/p+-y9_.9\5cx41x	2068		]{`\5cn\5c\5c'\5c\5c
+shell	'/media/p,?,x' 240	/media/p,?,x	240
+shell	'/media/p--x=\0e\15^; \5cx' 1251 'abx-0z${HOME}bbc\5cn' ''	/media/p--x=\0e\15^; \5cx	1251	abx-0z${HOME}bbc\5cn	
+shell	'/media/p--x=zyc'\5c''\5c'\5c'''\5c''^=.cx' 1622	/media/p--x=zyc'\5c''^=.cx	1622
+shell	'/media/p--x=zyc'\5c''\5c'\5c'''\5c''^=.cx' 1893 'x_/^&a|b' ' ;<.-/%%\0f-0' zc0b '['	/media/p--x=zyc'\5c''^=.cx	1893	x_/^&a|b	 ;<.-/%%\0f-0	zc0b	[
+shell	'/media/p--x=zyc'\5c''\5c'\5c'''\5c''^=.cx' 694 'ñ@*by;._c' 'b?' ' -0y\0f(>' ' ///%-}\17' 'y%d0c.[\5ca'	/media/p--x=zyc'\5c''^=.cx	694	ñ@*by;._c	b?	 -0y\0f(>	 ///%-}\17	y%d0c.[\5ca
+shell	'/media/p-\5cx41x' 1101 '' '\5c\5c`}&'\5c''z/' ',;'	/media/p-\5cx41x	1101		\5c\5c`}&'z/	,;
+shell	'/media/p-xz 0\11-_.\5c\5c*x' 834 - 'y9\1c%%:=' '\5c\5c]%d}' ':.y_($]\17%' ''	/media/p-xz 0\11-_.\5c\5c*x	834	-	y9\1c%%:=	\5c\5c]%d}	:.y_($]\17%	
+shell	'/media/p.az0\5cna]%$x' 1625	/media/p.az0\5cna]%$x	1625
+shell	'/media/p0y`x' 2842 'z_y>xc|' 'a[`&\5c%'	/media/p0y`x	2842	z_y>xc|	a[`&\5c%
+shell	'/media/p9a0* $x' 2732	/media/p9a0* $x	2732
+shell	'/media/p9z_%<--x=\5cx410yc\18x' 2866 '$$' ' ' '<\08`' ''\5c''\5c'\5c'''\5c''z' '"9cbc^<'	/media/p9z_%<--x=\5cx410yc\18x	2866	$$	 	<\08`	'\5c''z	"9cbc^<
+shell	'/media/p:--x=%h-_字%x' 2637	/media/p:--x=%h-_字%x	2637
+shell	'/media/p:;x' 2870 ')' '' '$$\5c%\1c^' '\0e+_' ':_xy_c0 '	/media/p:;x	2870	)		$$\5c%\1c^	\0e+_	:_xy_c0 
+shell	'/media/p:;x' 649 '}:\5c%.z9{-' '/xa\05 {' '9\5cb\13/a/bñ'	/media/p:;x	649	}:\5c%.z9{-	/xa\05 {	9\5cb\13/a/bñ
+shell	'/media/p;x' 1106 '[z9:' ' ${HOME}xac' ''\5c'''	/media/p;x	1106	[z9:	 ${HOME}xac	'
+shell	'/media/p<"#$HOME&x' 1541 '%d/(' '+_/b\5cx41)ñb/_=' '<-9/'	/media/p<"#$HOME&x	1541	%d/(	+_/b\5cx41)ñb/_=	<-9/
+shell	'/media/p<"#$HOME&x' 1627 'c&`'	/media/p<"#$HOME&x	1627	c&`
+shell	'/media/p<#[\1a+,x' 1249 a-_ac '`'	/media/p<#[\1a+,x	1249	a-_ac	`
+shell	'/media/p<y::x' 1604	/media/p<y::x	1604
+shell	'/media/p<y::x' 1943 '' '$HOME@|c0y#+' ' -z0>~9/yby'	/media/p<y::x	1943		$HOME@|c0y#+	 -z0>~9/yby
+shell	'/media/p=;b0:@x' 2672 ''\5c''\5c'\5c'''\5c''%h' 'a9-`y--y\5c\5c' y+ '' '$=\13~{{'	/media/p=;b0:@x	2672	'\5c''%h	a9-`y--y\5c\5c	y+		$=\13~{{
+shell	'/media/p=字zyc ;$x' 379 '#--x=$HOME' '@0by,\5c' '-]'	/media/p=字zyc ;$x	379	#--x=$HOME	@0by,\5c	-]
+shell	'/media/p?x' 420 '\5c?<' ''\5c''\5c'\5c'''\5c''' '\10xcyñ-_xz' ''	/media/p?x	420	\5c?<	'\5c''	\10xcyñ-_xz	
+shell	'/media/p?y\14\5cn=x' 2001 ''\5c''\5c'\5c'''\5c''' '\0f\5cn/a/b \0c0.c' '\089aa'	/media/p?y\14\5cn=x	2001	'\5c''	\0f\5cn/a/b \0c0.c	\089aa
+shell	'/media/p?y\14\5cn=x' 2886 '[`' /a/b '  ' ',\5cn'\5c''\5c'\5c'''\5c''\5c\5c]0y' 'xb ;<0(9y'	/media/p?y\14\5cn=x	2886	[`	/a/b	  	,\5cn'\5c''\5c\5c]0y	xb ;<0(9y
+shell	'/media/p\5c\5c--x= !;x.x' 400 '$\5c%y' '.#$ay-0%%ñ' : '--x= z ;@' '%hacñ%$$'	/media/p\5c\5c--x= !;x.x	400	$\5c%y	.#$ay-0%%ñ	:	--x= z ;@	%hacñ%$$
+shell	'/media/p\5c\5c\5cx41x' 1186 '-0x%h$HOMEy)\0e' '' ' ;y\17?%d+_' '$HOME^!' ''	/media/p\5c\5c\5cx41x	1186	-0x%h$HOMEy)\0e		 ;y\17?%d+_	$HOME^!	
+shell	'/media/p\5ca-x' 2393 a_x.%d	/media/p\5ca-x	2393	a_x.%d
+shell	'/media/p\5cn"x' 2329	/media/p\5cn"x	2329
+shell	'/media/p_'\5c''-|[x' 2811 '\5cn/a/ba' 'ñ>?_${HOME}` '	/media/p_'-|[x	2811	\5cn/a/ba	ñ>?_${HOME}` 
+shell	'/media/p_-__0\1a--x=|bcb0x' 2342 ']' '' 'y-\16'	/media/p_-__0\1a--x=|bcb0x	2342	]		y-\16
+shell	'/media/p_y${HOME},|^x' 1270	/media/p_y${HOME},|^x	1270
+shell	'/media/pa<yc|\1bx' 523 '\0f^\0acb9.b' '%--z* ' '\5cn9.-'\5c'']' 'ñ$$`$\0b.b'	/media/pa<yc|\1bx	523	\0f^\0acb9.b	%--z* 	\5cn9.-']	ñ$$`$\0b.b
+shell	'/media/pb0}+\5c-字 ;x' 2152 '{)}!字_z,' xz-ya	/media/pb0}+\5c-字 ;x	2152	{)}!字_z,	xz-ya
+shell	'/media/pba${HOME}=x' 1185 '\5c%\0az}\1a,$$' ']?/9a--_['	/media/pba${HOME}=x	1185	\5c%\0az}\1a,$$	]?/9a--_[
+shell	'/media/pb{x' 948 '* ac' '' '"\0f^$'	/media/pb{x	948	* ac		"\0f^$
+shell	'/media/px=x' 2831 '\08'	/media/px=x	2831	\08
+shell	'/media/pxx9z+!--x=%hzxzx' 1326 '字[#' ' yz9;字' 'ñ%d\0f;|'	/media/pxx9z+!--x=%hzxzx	1326	字[#	 yz9;字	ñ%d\0f;|
+shell	'/media/pxx9z+!--x=%hzxzx' 271	/media/pxx9z+!--x=%hzxzx	271
+shell	'/media/pyab+ &>(`x' 1073	/media/pyab+ &>(`x	1073
+shell	'/media/pz_~y--x' 775	/media/pz_~y--x	775
+shell	'/media/p{\05a+*a]x' 2071 '[' '.@!xzc.z' ''\5c''\0c}' ']="' '.zc'	/media/p{\05a+*a]x	2071	[	.@!xzc.z	'\0c}	]="	.zc
+shell	'/media/p|&\07`#zax' 106	/media/p|&\07`#zax	106
+shell	'/media/p|&\07`#zax' 1629 '' '?,\0c(.0x>}' '&y9z!_ab>^' xy_ '-|&\0b '	/media/p|&\07`#zax	1629		?,\0c(.0x>}	&y9z!_ab>^	xy_	-|&\0b 
+shell	'/media/p|c0aabx' 639	/media/p|c0aabx	639
+shell	'/media/p}x' 1671 'ñ\5cx41/a/b'	/media/p}x	1671	ñ\5cx41/a/b
+shell	'/media/p,\1b'\5c''x' 1672 ']/a/b9y' /ba '[' ''	/media/p,\1b'x	1672	]/a/b9y	/ba	[	
+shell	'/media/p ñ[cy&,9x' 1576 '-_ ~' '字$HOME-%-\5cx41-'	/media/p ñ[cy&,9x	1576	-_ ~	字$HOME-%-\5cx41-
+shell	'/media/pñx' 1994 ')%h<^' _b '{x9$HOME/a/b]--x=' '\01'	/media/pñx	1994	)%h<^	_b	{x9$HOME/a/b]--x=	\01
+shell	'/media/p &@x' 468 '/_}--x=\02??' yaaz	/media/p &@x	468	/_}--x=\02??	yaaz
+shell	/media/args 1372 '!\1a^'\5c''' ',/90\06\05'	/media/args	1372	!\1a^'	,/90\06\05
+shell	/media/p%.yx0x 1992 '\19^b0字\0e!~' '' '/9b_$^9a.' '+\04'	/media/p%.yx0x	1992	\19^b0字\0e!~		/9b_$^9a.	+\04
+shell	/media/p9by0x 2701 '#\5c\5c};'	/media/p9by0x	2701	#\5c\5c};
+shell	/media/pyx 828	/media/pyx	828
+shell	/media/pzx 2128	/media/pzx	2128
+environment	"A=0xx\5cx16\5cx04';#"	A	0xx\16\04';#
+environment	"A=\5c\5c*\5cx1d"	A	\5c*\1d
+environment	"A=\5cx17"	A	\17
+environment	"A_b=(\5c"\5c\5c\5c\5c;"	A_b	("\5c\5c;
+environment	"A_b=<\5c\5c\5c\5cb_y."	A_b	<\5c\5cb_y.
+environment	"A_b=\5c\5cn.%%"	A_b	\5cn.%
+environment	"A_b=\5c\5cn\5c\5cn\5c\5c"	A_b	\5cn\5cn\5c
+environment	"A_b=\5cx0c#/b9>"	A_b	\0c#/b9>
+environment	"A_b=^\5c">xcb~*"	A_b	^">xcb~*
+environment	"LONG_NAME= )\5cx0fñ\5cx05_az"	LONG_NAME	 )\0fñ\05_az
+environment	"LONG_NAME= ;,:'\5c\5c'' <"	LONG_NAME	 ;,:'\5c'' <
+environment	"LONG_NAME=/x9$\5c\5cx410a."	LONG_NAME	/x9$\5cx410a.
+environment	"LONG_NAME=0a!(%%h\5cx13$\5cx1d"	LONG_NAME	0a!(%h\13$\1d
+environment	"LONG_NAME=az&/a/b<%%%%(\5cx1d"	LONG_NAME	az&/a/b<%%(\1d
+environment	"LONG_NAME=x0_\5cx1bxxa^\5c\5c\5c\5c{"	LONG_NAME	x0_\1bxxa^\5c\5c{
+environment	"LONG_NAME=zy|%%aba_a+ ;"	LONG_NAME	zy|%aba_a+ ;
+environment	"_1=0b9x--x=9*\5c\5cn("	_1	0b9x--x=9*\5cn(
+environment	"_1=<xzc%%z %%h"	_1	<xzc%z %h
+environment	"_1=\5c\5c%%"	_1	\5c%
+environment	"_1=\5cx03'\5c\5c''+az#>\5cx18"	_1	\03'\5c''+az#>\18
+environment	"_1=\5cx0e字'\5c\5c''@xc%%d"	_1	\0e字'\5c''@xc%d
+environment	A_b=*z0$$|+,	A_b	*z0$$|+,
+environment	A_b=,c0-x09-[)	A_b	,c0-x09-[)
+environment	A_b=:<|~cza9	A_b	:<|~cza9
+environment	LONG_NAME=:#	LONG_NAME	:#
+environment	LONG_NAME=z9	LONG_NAME	z9
+environment	LONG_NAME=~ [b0c%%%%b^	LONG_NAME	~ [b0c%%b^
+environment	LONG_NAME=字	LONG_NAME	字
+environment	_1=$(<	_1	$(<
+environment	_1=}	_1	}
+value	/media/\05\5c\1e`d	/media/\05\5c\1e`d
+value	/media/\07cc-+( :d	/media/\07cc-+( :d
+value	/media/\10+%%d	/media/\10+%d
+value	/media/\12字}b9d	/media/\12字}b9d
+value	/media/! ;^\11d	/media/! ;^\11d
+value	/media/$$$d	/media/$$$d
+value	/media/%%\5c0-z_.>a.d	/media/%\5c0-z_.>a.d
+value	/media/%%h?(\5c\5cd	/media/%h?(\5c\5cd
+value	/media/%%h?^ba^(?d	/media/%h?^ba^(?d
+value	/media/(d	/media/(d
+value	/media/(字#_%%d	/media/(字#_%d
+value	/media/)bxy\5cn%%%%`<d	/media/)bxy\5cn%%`<d
+value	/media/-y%%:d	/media/-y%:d
+value	/media/0d	/media/0d
+value	/media/0xd	/media/0xd
+value	/media/:0a|.0zd	/media/:0a|.0zd
+value	/media/>x-.d	/media/>x-.d
+value	/media/[az^*d	/media/[az^*d
+value	/media/\5c\5c%%hd	/media/\5c\5c%hd
+value	/media/_0-~\5c\5c :?d	/media/_0-~\5c\5c :?d
+value	/media/_9c '\5c''c%%%%|d	/media/_9c '\5c''c%%|d
+value	/media/_ba )d	/media/_ba )d
+value	/media/a0b$HOMEy_.b}*d	/media/a0b$HOMEy_.b}*d
+value	/media/ba9x^9az"|d	/media/ba9x^9az"|d
+value	/media/cx.d	/media/cx.d
+value	/media/y{@9aad	/media/y{@9aad
+value	/media/y{\5c%%+abd	/media/y{\5c%+abd
+value	/media/~yb-__%%h字d	/media/~yb-__%h字d
+value	/media/ '\5c''%%d.a:"d	/media/ '\5c''%d.a:"d
+value	/media/ by~^d	/media/ by~^d

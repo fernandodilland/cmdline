@@ -1,0 +1,24 @@
+[package]
+name = "cmdline"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Writes a command into a systemd unit, a .desktop file, a crontab or a shell script, with the quotes and escapes of each one"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/cmdline"
+documentation = "https://docs.rs/cmdline"
+readme = "README.md"
+keywords = ["systemd", "crontab", "desktop", "quote", "escape"]
+categories = ["os::linux-apis", "command-line-utilities"]
+exclude = [".github/", "docs/"]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
